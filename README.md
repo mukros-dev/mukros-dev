@@ -9,7 +9,7 @@
 
 ### Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,vscode,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,git,github,vscode,linux&theme=dark" />
 </p>
 
 ### Stats
